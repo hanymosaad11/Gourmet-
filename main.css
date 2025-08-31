@@ -1,0 +1,217 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Times New Roman", Georgia, Serif;
+}
+hr {
+  width: 80%;
+  margin: 20px auto;
+}
+.contener {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 768px) {
+  .contener {
+    width: 750px;
+  }
+}
+@media (min-width: 992px) {
+  .contener {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) {
+  .contener {
+    width: 1170px;
+  }
+}
+/*start header */
+.header {
+  padding: 20px 10px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+.header span {
+  font-size: 20px;
+  margin-left: 30px;
+}
+.header .links {
+  list-style: none;
+  display: flex;
+  margin-right: 30px;
+}
+.header .links li {
+  padding: 10px;
+}
+.header .links li a {
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+.header .links li:hover {
+  background-color: #eee;
+}
+
+/* end header */
+/* start landing */
+.landing {
+  position: relative;
+  background-image: url(./img/hamburger.jpg);
+  background-size: cover;
+  height: calc(100vh - 78.4px);
+  position: relative;
+}
+.landing p {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  font-size: 50px;
+  color: rgba(0, 0, 0, 0.551);
+}
+/* end landing */
+/* start about */
+.about {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.about .contener {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.about .contener img {
+  padding: 10px;
+  width: 600px;
+  height: 750px;
+}
+.about .contener .info {
+  width: 500px;
+  text-align: center;
+  padding: 20px;
+}
+.about .contener .info h2 {
+  font-size: 40px;
+  padding: 5px 10px;
+  margin: 30px auto;
+  letter-spacing: 3px;
+}
+.about .contener .info h5 {
+  font-size: 20px;
+  padding: 5px 10px;
+  margin: 50px auto 20px;
+  letter-spacing: 5px;
+}
+.about .contener .info .pra1 {
+  line-height: 1.6;
+  font-size: 25px;
+  text-align: justify;
+}
+.about .contener .info .pra2 {
+  margin-top: 30px;
+  line-height: 1.6;
+  font-size: 25px;
+  opacity: 0.3;
+  text-align: justify;
+}
+/* end about */
+/* start menu */
+.menu {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.menu .contener {
+  display: flex;
+  gap: 40;
+}
+.menu .contener .info {
+  padding: 20px;
+}
+.menu .contener img {
+  padding: 10px;
+  width: 600px;
+  height: 750px;
+}
+.menu .contener .info h1 {
+  text-align: center;
+  font-size: 50px;
+  padding: 20px 10px;
+}
+.menu .contener .info .box {
+  margin-top: 40px;
+}
+.menu .contener .info .box h2 {
+  padding: 10px;
+  margin-top: 20px;
+  letter-spacing: 5px;
+}
+.menu .contener .info .box p {
+  padding: 10px;
+  margin-top: 20px;
+}
+/* end menu */
+/* start contact */
+.contact {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.contact .contener h2 {
+  font-size: 50px;
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-left: 10px;
+}
+.contact .contener .info span {
+  display: block;
+  padding: 20px;
+}
+.contact .contener .info span:first-child {
+  line-height: 1.5;
+  font-size: 20px;
+}
+.contact .contener .info span:nth-child(2) {
+  font-weight: bold;
+  font-size: 25px;
+  color: #1d2951;
+}
+.contact .contener .info span:last-child {
+  font-size: 18px;
+}
+.contact .contener form {
+  margin-left: 10px;
+}
+.contact .contener form input {
+  display: block;
+  width: 90%;
+  padding: 10px 10px;
+  border: none;
+  margin-top: 25px;
+  border-bottom: 2px solid #eee;
+}
+.contact .contener form button {
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  background-color: #eee;
+}
+/* end contact */
+/* start footer */
+.footer p {
+  text-align: center;
+  font-weight: bold;
+  width: 100%;
+  padding: 20px;
+  background-color: #ccc;
+}
+/* end footer */
